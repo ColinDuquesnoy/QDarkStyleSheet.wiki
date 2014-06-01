@@ -1,4 +1,4 @@
-# Welcome to the QDarkStyleSheet wiki!
+# Welcome!
 
 This wiki is a place where you can showcase projects that are using QDarkStyle. It is meant to be edited and maintained directly by users.
 
