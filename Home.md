@@ -1,6 +1,9 @@
 # Welcome!
+Welcome to the QDarkStylesheet wiki!
 
 This wiki is a place where you can showcase projects that are using QDarkStyle. It is meant to be edited and maintained directly by users.
+
+Do not hesitate to add your own entry!
 
 # Projects
 
@@ -16,6 +19,11 @@ This wiki is a place where you can showcase projects that are using QDarkStyle. 
 
 ![Editor](https://cloud.githubusercontent.com/assets/1681217/3141390/8902bfae-e978-11e3-93b6-474eca0c468e.png)
 
+## Urho3DEditor
 
-
-
+- Author: Aster Jian
+- Repository: unknown
+- Homepage: unknown
+- Description: Qt based editor for a open source game engine call Urho3D (https://github.com/urho3d/Urho3D)
+- Screenshots:
+![Urho3DEditor](https://dl.dropboxusercontent.com/u/30076656/QDarkStyleSheet%20screenshots/AB03A5EF%4026469F7E.9EE78553.jpg)
