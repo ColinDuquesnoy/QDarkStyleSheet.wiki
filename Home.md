@@ -35,4 +35,4 @@ Do not hesitate to add your own entry!
 - Homepage: https://github.com/aster2013/ParticleEditor2D
 - Description: Qt based editor 2D particle editor for Urho3D
 - Screenshots:
-![Urho3DEditor](http://sh.yun.ftn.qq.com/ftn_handler/d9f2e3b653729cfac619ca3ec40ace40457262517b9f526cf2c641b9f5d966be?fname=ParticleEditor2D2014-6-29%2012.4.50.jpg)
+![ParticleEditor2D](http://sh.yun.ftn.qq.com/ftn_handler/d9f2e3b653729cfac619ca3ec40ace40457262517b9f526cf2c641b9f5d966be?fname=ParticleEditor2D2014-6-29%2012.4.50.jpg)
