@@ -28,3 +28,13 @@ Do not hesitate to add your own entry!
 - Screenshots:
 ![Urho3DEditor](https://dl.dropboxusercontent.com/u/30076656/QDarkStyleSheet%20screenshots/AB03A5EF%4026469F7E.9EE78553.jpg)
 
+## KarmaDebugger
+
+- Author: ussrhero
+- Repository: https://karmadbg.codeplex.com/
+- Homepage: https://pypi.python.org/pypi/KarmaDbg/0.1.3
+- Description: Windows native code debugger based on pykd
+- Screenshots:
+![karmadbg.png](http://download-codeplex.sec.s-msft.com/Download?ProjectName=karmadbg&DownloadId=931440)
+![karmadbg.png](http://download-codeplex.sec.s-msft.com/Download?ProjectName=karmadbg&DownloadId=931441)
+
