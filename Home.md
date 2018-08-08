@@ -38,3 +38,12 @@ Do not hesitate to add your own entry!
 ![karmadbg.png](http://download-codeplex.sec.s-msft.com/Download?ProjectName=karmadbg&DownloadId=931440)
 ![karmadbg.png](http://download-codeplex.sec.s-msft.com/Download?ProjectName=karmadbg&DownloadId=931441)
 
+## Tetris2000
+
+- Author: Adrien Malingrey
+- Repository: https://github.com/adrienmalin/Tetris2000
+- Description: Tetris clone
+- Screenshots:
+
+![Screenshot](https://github.com/adrienmalin/Tetris2000/raw/master/screenshots/Tetris2000.png "Screenshot")
+![Settings](https://github.com/adrienmalin/Tetris2000/raw/master/screenshots/Settings.png "Settings")
