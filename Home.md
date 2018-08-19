@@ -41,7 +41,8 @@ Do not hesitate to add your own entry!
 ## Tetris2000
 
 - Author: Adrien Malingrey
-- Repository: https://github.com/adrienmalin/Tetris2000
+- Repository: https://github.com/adrienmalin/TETRIS2000/
+- Homepage: https://adrienmalin.github.io/TETRIS2000/
 - Description: Tetris clone
 - Screenshots:
 
