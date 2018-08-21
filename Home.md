@@ -46,5 +46,5 @@ Do not hesitate to add your own entry!
 - Description: Tetris clone
 - Screenshots:
 
-![Screenshot](https://github.com/adrienmalin/Tetris2000/raw/master/screenshots/Tetris2000.png "Screenshot")
-![Settings](https://github.com/adrienmalin/Tetris2000/raw/master/screenshots/Settings.png "Settings")
+![Screenshot](https://github.com/adrienmalin/Tetris2000/raw/gh-pages/screenshots/Tetris2000.png "Screenshot")
+![Settings](https://github.com/adrienmalin/Tetris2000/raw/gh-pages/screenshots/Settings.png "Settings")
