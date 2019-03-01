@@ -48,3 +48,16 @@ Do not hesitate to add your own entry!
 
 ![Screenshot](https://github.com/adrienmalin/Tetris2000/raw/gh-pages/screenshots/Tetris2000.png "Screenshot")
 ![Settings](https://github.com/adrienmalin/Tetris2000/raw/gh-pages/screenshots/Settings.png "Settings")
+
+
+## DB Browser for SQLite
+
+- Authors: https://github.com/sqlitebrowser/sqlitebrowser/graphs/contributors
+- Repository: https://github.com/sqlitebrowser/sqlitebrowser
+- Homepage: https://sqlitebrowser.org/
+- Description: DB Browser for SQLite (DB4S) is a high quality, visual, open source tool to create, design, and edit database files compatible with SQLite.
+- Screenshots:
+
+![Linux](https://user-images.githubusercontent.com/13812910/53599565-c3ad4300-3ba7-11e9-96fd-0d8f74139d6d.png "Linux")
+![macOS](https://user-images.githubusercontent.com/406299/53607186-cd6b9080-3c11-11e9-8c85-bb7229f862c5.png "macOS")
+![Windows](https://user-images.githubusercontent.com/406299/53635435-3df5ca00-3c71-11e9-905b-378e251cc6c1.png "Windows")
