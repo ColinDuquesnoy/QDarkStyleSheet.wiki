@@ -61,3 +61,13 @@ Do not hesitate to add your own entry!
 ![Linux](https://user-images.githubusercontent.com/13812910/53599565-c3ad4300-3ba7-11e9-96fd-0d8f74139d6d.png "Linux")
 ![macOS](https://user-images.githubusercontent.com/406299/53607186-cd6b9080-3c11-11e9-8c85-bb7229f862c5.png "macOS")
 ![Windows](https://user-images.githubusercontent.com/406299/53635435-3df5ca00-3c71-11e9-905b-378e251cc6c1.png "Windows")
+
+## SoftFM GUI
+
+- Author: Hüseyin Kozan
+- Repository: https://gitlab.com/huseyinkozan/softfm-gui
+- Homepage: https://github.com/huseyinkozan/softfm-gui
+- Description: A GUI wrapper for [SoftFM](https://github.com/f4exb/ngsoftfm).
+- Screenshots:
+
+![SoftFM-GUI](https://gitlab.com/huseyinkozan/softfm-gui/-/raw/master/docs/screenshot-dark.png)
