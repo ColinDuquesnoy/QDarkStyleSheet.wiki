@@ -71,3 +71,12 @@ Do not hesitate to add your own entry!
 - Screenshots:
 
 ![SoftFM-GUI](https://gitlab.com/huseyinkozan/softfm-gui/-/raw/master/docs/screenshot-dark.png)
+
+## BookBrain
+
+- Authors: https://github.com/ben-n93
+- Repository: https://github.com/ben-n93/BookBrain
+- Description: A reading journal for keeping track of the books you've read.
+
+- Screenshot:
+![image](https://user-images.githubusercontent.com/84557025/154206025-6acc59c3-694b-48a3-b48d-ec3e2a91e0f3.png)
